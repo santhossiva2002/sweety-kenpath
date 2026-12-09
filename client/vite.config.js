@@ -2,6 +2,6 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
   esbuild: { jsx: 'automatic' },
-  server: { proxy: { '/api': 'http://localhost:3001' } },
-  preview: { proxy: { '/api': 'http://localhost:3001' } },
+  server: { proxy: { '/api': 'http://127.0.0.1:3001' } },
+  preview: { proxy: { '/api': 'http://127.0.0.1:3001' } },
 });

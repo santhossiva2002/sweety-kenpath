@@ -65,7 +65,7 @@ button { font-weight: 700; }
 .header-inner { min-height: 72px; display: flex; justify-content: space-between; align-items: center; gap: 14px; }
 .header-user { display: flex; align-items: center; gap: 14px; }
 .header-user span { max-width: 38vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.dashboard { display: grid; padding-block: 28px; gap: 22px; }
+.dashboard { display: grid; grid-template-columns: minmax(0, 1fr); padding-block: 28px; gap: 22px; }
 .hero { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
 .hero .muted { margin-top: 10px; }
 .report-date { flex: 0 0 175px; }
